@@ -1,6 +1,6 @@
 # Repository agent guidance
 
-Shared engineering policy belongs in the managed `coding-agent-conventions` snapshot. Reusable agent procedures belong in `coding-agent-skills`. Deterministic validation, evidence, convergence, and integration mechanics belong in `coding-tooling`. Keep this file focused on `file-sharing` boundaries.
+Shared engineering policy belongs in `coding-agent-conventions`; `conventions.json` selects the modules and no copy is kept here. Reusable agent procedures belong in `coding-agent-skills`. Deterministic validation, evidence, convergence, and integration mechanics belong in `coding-tooling`. Keep this file focused on `file-sharing` boundaries.
 
 ## Product boundary
 
